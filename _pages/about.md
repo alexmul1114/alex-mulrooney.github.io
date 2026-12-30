@@ -39,6 +39,10 @@ Hello! I am currently a second year PhD student at the University of Delaware in
   @media (min-width: 576px) {
     .profile.float-right { width: 22%; min-width: 180px; margin-left: 2rem; }
   }
+  /* on phones, stack a smaller photo and the links above the bio */
+  @media (max-width: 575.98px) {
+    .profile.float-right { float: none; max-width: 220px; margin-left: 0; margin-bottom: 1.5rem; }
+  }
 </style>
 
 ## Publications
