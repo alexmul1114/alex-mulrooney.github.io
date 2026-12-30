@@ -8,6 +8,13 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
+  more_info: >
+    <div style="font-family: var(--bs-body-font-family, Roboto, sans-serif); line-height: 2">
+    <div>Newark, DE</div>
+    <div><a href="mailto:alexmul@udel.edu" style="color: inherit"><i class="fa-solid fa-envelope fa-fw"></i> Email</a></div>
+    <div><a href="https://scholar.google.com/citations?user=e7nBKM4AAAAJ&amp;hl=en" style="color: inherit"><i class="fa-solid fa-graduation-cap fa-fw"></i> Google Scholar</a></div>
+    <div><a href="https://github.com/alexmul1114" style="color: inherit"><i class="fa-brands fa-github fa-fw"></i> GitHub</a></div>
+    </div>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
