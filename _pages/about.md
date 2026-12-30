@@ -32,7 +32,14 @@ latest_posts:
 
 Hello! I am currently a second year PhD student at the University of Delaware in the Department of Electrical and Computer Engineering, advised by David Hong. I am fortunate to be supported by an NSF Graduate Research Fellowship. My research interests include tensor decompositions, deep learning, and optimization.
 
-<div style="clear: both; padding-top: 1rem"></div>
+<style>
+  /* keep bio and papers in their own column beside the photo */
+  .profile + .clearfix { display: flow-root; }
+  /* narrower photo column, except on phones */
+  @media (min-width: 576px) {
+    .profile.float-right { width: 22%; min-width: 180px; margin-left: 2rem; }
+  }
+</style>
 
 ## Publications
 
