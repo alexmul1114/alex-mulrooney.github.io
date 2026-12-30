@@ -25,3 +25,18 @@ latest_posts:
 
 [TODO]
 
+## Publications
+
+<div class="publications">
+
+{% bibliography --file papers.bib %}
+
+</div>
+
+## Preprints
+
+<div class="publications">
+
+{% bibliography --file preprints.bib %}
+
+</div>
