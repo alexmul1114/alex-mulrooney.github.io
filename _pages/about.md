@@ -30,7 +30,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello! I am currently a second year PhD student at the University of Delaware in the Department of Electrical and Computer Engineering, advised by David Hong. I am fourtanate to be supported by an NSF Graduate Research Fellowship. My research interests include tensor decompositions, deep learning, and optimization.
+Hello! I am currently a second year PhD student at the University of Delaware in the Department of Electrical and Computer Engineering, advised by David Hong. I am fortunate to be supported by an NSF Graduate Research Fellowship. My research interests include tensor decompositions, deep learning, and optimization.
+
+<div style="clear: both; padding-top: 1rem"></div>
 
 ## Publications
 
